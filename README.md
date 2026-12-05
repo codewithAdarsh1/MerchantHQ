@@ -4,6 +4,16 @@ MerchantHQ is an AI-powered commerce operations workspace built for retail store
 
 ---
 
+## Product Walkthrough
+
+<video src="./public/assets/aistudio/merchanthq-launch-reel__6__45b0e5eb.mp4" controls muted playsinline width="360">
+  Your browser or Markdown viewer does not support inline video playback.
+</video>
+
+> [Watch the MerchantHQ Launch Reel (MP4)](./public/assets/aistudio/merchanthq-launch-reel__6__45b0e5eb.mp4)
+
+---
+
 ## Core Capabilities
 
 ### 1. Universal Business Onboarding & Website AI Context
